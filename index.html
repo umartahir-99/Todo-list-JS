@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="bg-gradient-to-r from-blue-200 via-blue-500 to-indigo-800">
+    <div>
+      <div
+        class="border m-20 mx-80 py-10 bg-white border-gray-200 rounded transition-shadow duration-500 hover:shadow-2xl"
+      >
+        <h1 class="flex justify-center text-5xl font-bold">ToDo List</h1>
+        <div
+          class="container mx-auto p-10 flex flex-col gap-3 justify-center w-1/2"
+        >
+          <input
+            id="todo-title"
+            type="text"
+            placeholder="Enter Title"
+            class="border border-gray-300 rounded p-1 px-5 mx-2 focus:outline-none"
+          />
+
+          <input
+            id="todo-location"
+            type="text"
+            placeholder="Enter Location"
+            class="border border-gray-300 rounded p-1 px-5 mx-2 focus:outline-none"
+          />
+
+          <input
+            id="todo-text"
+            type="text"
+            placeholder="Enter Description"
+            class="border border-gray-300 rounded p-1 px-5 mx-2 focus:outline-none"
+          />
+          <div class="flex justify-center">
+            <button
+              id="add-btn"
+              class="bg-blue-600 text-white p-1 px-8 rounded font-bold mx-5 hover:bg-blue-800 transition-all duration-300"
+            >
+              Add
+            </button>
+          </div>
+          <div>
+            <ul id="todo-list">
+              <li></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
